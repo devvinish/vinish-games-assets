@@ -1,0 +1,486 @@
+[
+ {
+  "file": "candy-cake-hill.glb",
+  "world": "candy",
+  "kind": "cake-hill",
+  "size": [
+   48,
+   20.672,
+   35.998
+  ],
+  "minY": 0
+ },
+ {
+  "file": "candy-cake.glb",
+  "world": "candy",
+  "kind": "cake",
+  "size": [
+   0.639,
+   0.364,
+   0.639
+  ],
+  "minY": 0
+ },
+ {
+  "file": "candy-cupcake.glb",
+  "world": "candy",
+  "kind": "cupcake",
+  "size": [
+   0.734,
+   0.932,
+   0.726
+  ],
+  "minY": -0.122
+ },
+ {
+  "file": "candy-donut.glb",
+  "world": "candy",
+  "kind": "donut",
+  "size": [
+   0.245,
+   0.095,
+   0.283
+  ],
+  "minY": 0
+ },
+ {
+  "file": "candy-gumdrop-hills.glb",
+  "world": "candy",
+  "kind": "gumdrops",
+  "size": [
+   48,
+   11.2,
+   32.002
+  ],
+  "minY": 0
+ },
+ {
+  "file": "candy-icecream.glb",
+  "world": "candy",
+  "kind": "ice-cream",
+  "size": [
+   0.235,
+   0.463,
+   0.272
+  ],
+  "minY": 0
+ },
+ {
+  "file": "candy-lollipop-grove.glb",
+  "world": "candy",
+  "kind": "lollipop-grove",
+  "size": [
+   28,
+   12.391,
+   24.001
+  ],
+  "minY": 0
+ },
+ {
+  "file": "candy-lollipop.glb",
+  "world": "candy",
+  "kind": "lollipop",
+  "size": [
+   0.039,
+   0.38,
+   0.188
+  ],
+  "minY": 0
+ },
+ {
+  "file": "candy-popsicle.glb",
+  "world": "candy",
+  "kind": "popsicle",
+  "size": [
+   0.291,
+   0.99,
+   0.08
+  ],
+  "minY": -0.263
+ },
+ {
+  "file": "candy-swirltree.glb",
+  "world": "candy",
+  "kind": "candy-tree",
+  "size": [
+   4.606,
+   7.349,
+   1.679
+  ],
+  "minY": 0
+ },
+ {
+  "file": "cave-crystal-big.glb",
+  "world": "cave",
+  "kind": "crystal",
+  "size": [
+   1.476,
+   1.655,
+   1.482
+  ],
+  "minY": -0.002
+ },
+ {
+  "file": "cave-crystal.glb",
+  "world": "cave",
+  "kind": "crystal",
+  "size": [
+   0.764,
+   0.817,
+   0.782
+  ],
+  "minY": 0.009
+ },
+ {
+  "file": "cave-gem-blue.glb",
+  "world": "cave",
+  "kind": "gem",
+  "size": [
+   0.369,
+   0.789,
+   0.261
+  ],
+  "minY": -0.395
+ },
+ {
+  "file": "cave-mineral.glb",
+  "world": "cave",
+  "kind": "crystal-cluster",
+  "size": [
+   0.588,
+   0.437,
+   0.564
+  ],
+  "minY": -0.111
+ },
+ {
+  "file": "cave-rock1.glb",
+  "world": "cave",
+  "kind": "rock",
+  "size": [
+   0.619,
+   0.566,
+   0.698
+  ],
+  "minY": -0.018
+ },
+ {
+  "file": "cave-rocks2.glb",
+  "world": "cave",
+  "kind": "rock",
+  "size": [
+   0.304,
+   0.08,
+   0.262
+  ],
+  "minY": 0
+ },
+ {
+  "file": "cave-rocks3.glb",
+  "world": "cave",
+  "kind": "rock",
+  "size": [
+   7.278,
+   2.153,
+   1.318
+  ],
+  "minY": -0.21
+ },
+ {
+  "file": "desert-arch.glb",
+  "world": "desert",
+  "kind": "rock-arch",
+  "size": [
+   30,
+   15.575,
+   30
+  ],
+  "minY": -1.501
+ },
+ {
+  "file": "desert-cactus-column.glb",
+  "world": "desert",
+  "kind": "cactus",
+  "size": [
+   0.331,
+   0.396,
+   0.283
+  ],
+  "minY": -0.05
+ },
+ {
+  "file": "desert-cactus-flowers.glb",
+  "world": "desert",
+  "kind": "cactus",
+  "size": [
+   0.112,
+   0.938,
+   0.734
+  ],
+  "minY": -0.008
+ },
+ {
+  "file": "desert-cactus-tall.glb",
+  "world": "desert",
+  "kind": "cactus",
+  "size": [
+   0.342,
+   1.411,
+   1.002
+  ],
+  "minY": -0.011
+ },
+ {
+  "file": "desert-deadtree1.glb",
+  "world": "desert",
+  "kind": "dead-tree",
+  "size": [
+   2.971,
+   4.382,
+   1.105
+  ],
+  "minY": 0
+ },
+ {
+  "file": "desert-deadtree2.glb",
+  "world": "desert",
+  "kind": "dead-tree",
+  "size": [
+   6.729,
+   11.488,
+   6.379
+  ],
+  "minY": -0.336
+ },
+ {
+  "file": "desert-mesa.glb",
+  "world": "desert",
+  "kind": "mesa",
+  "size": [
+   51.998,
+   18.984,
+   52.093
+  ],
+  "minY": -1.501
+ },
+ {
+  "file": "desert-rock1.glb",
+  "world": "desert",
+  "kind": "rock",
+  "size": [
+   7.671,
+   3.289,
+   7.333
+  ],
+  "minY": -0.316
+ },
+ {
+  "file": "desert-rock2.glb",
+  "world": "desert",
+  "kind": "rock",
+  "size": [
+   5.314,
+   7.427,
+   5.193
+  ],
+  "minY": -0.272
+ },
+ {
+  "file": "desert-rock3.glb",
+  "world": "desert",
+  "kind": "rock",
+  "size": [
+   8.543,
+   8.206,
+   7.619
+  ],
+  "minY": -0.234
+ },
+ {
+  "file": "desert-rock4.glb",
+  "world": "desert",
+  "kind": "rock",
+  "size": [
+   2.742,
+   2.711,
+   2.519
+  ],
+  "minY": -0.473
+ },
+ {
+  "file": "gen-pedestal.glb",
+  "world": "general",
+  "kind": "pedestal",
+  "size": [
+   1.743,
+   2.315,
+   1.743
+  ],
+  "minY": 0.015
+ },
+ {
+  "file": "gen-trophy.glb",
+  "world": "general",
+  "kind": "trophy",
+  "size": [
+   0.165,
+   0.292,
+   0.119
+  ],
+  "minY": 0
+ },
+ {
+  "file": "neon-sign-tower.glb",
+  "world": "neon",
+  "kind": "sign-tower",
+  "size": [
+   18.999,
+   54.601,
+   18.999
+  ],
+  "minY": -0.001
+ },
+ {
+  "file": "neon-skyscraper1.glb",
+  "world": "neon",
+  "kind": "skyscraper",
+  "size": [
+   1.24,
+   4.48,
+   1.24
+  ],
+  "minY": 0
+ },
+ {
+  "file": "neon-skyscraper2.glb",
+  "world": "neon",
+  "kind": "skyscraper",
+  "size": [
+   1.24,
+   4.08,
+   1.24
+  ],
+  "minY": 0
+ },
+ {
+  "file": "sky-bush-flowers.glb",
+  "world": "sky",
+  "kind": "bush",
+  "size": [
+   1.915,
+   1.582,
+   1.965
+  ],
+  "minY": -0.235
+ },
+ {
+  "file": "sky-bush.glb",
+  "world": "sky",
+  "kind": "bush",
+  "size": [
+   2.069,
+   1.188,
+   2.065
+  ],
+  "minY": -0.289
+ },
+ {
+  "file": "sky-cloud1.glb",
+  "world": "sky",
+  "kind": "cloud",
+  "size": [
+   2.972,
+   1.632,
+   1.85
+  ],
+  "minY": -0.828
+ },
+ {
+  "file": "sky-cloud2.glb",
+  "world": "sky",
+  "kind": "cloud",
+  "size": [
+   4.006,
+   2.401,
+   2.447
+  ],
+  "minY": -0.236
+ },
+ {
+  "file": "sky-floating-island.glb",
+  "world": "sky",
+  "kind": "floating-island",
+  "size": [
+   18.535,
+   24.026,
+   18.395
+  ],
+  "minY": -0.001
+ },
+ {
+  "file": "sky-flowers.glb",
+  "world": "sky",
+  "kind": "flowers",
+  "size": [
+   1.488,
+   2.055,
+   1.591
+  ],
+  "minY": -0.035
+ },
+ {
+  "file": "sky-tree1.glb",
+  "world": "sky",
+  "kind": "tree",
+  "size": [
+   1.889,
+   2.481,
+   2.773
+  ],
+  "minY": -0.043
+ },
+ {
+  "file": "sky-tree2.glb",
+  "world": "sky",
+  "kind": "tree",
+  "size": [
+   3.728,
+   5.568,
+   2.264
+  ],
+  "minY": 0.002
+ },
+ {
+  "file": "sky-tree3.glb",
+  "world": "sky",
+  "kind": "tree",
+  "size": [
+   4.266,
+   5.589,
+   2.64
+  ],
+  "minY": 0
+ },
+ {
+  "file": "sky-tree4.glb",
+  "world": "sky",
+  "kind": "tree",
+  "size": [
+   1.663,
+   3.123,
+   2.541
+  ],
+  "minY": -0.054
+ },
+ {
+  "file": "sky-windmill.glb",
+  "world": "sky",
+  "kind": "windmill",
+  "size": [
+   16.3,
+   27.643,
+   16.3
+  ],
+  "minY": 0
+ }
+]
